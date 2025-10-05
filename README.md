@@ -1,5 +1,6 @@
 # 🎉 EventKonnect
 
+Maintainer [Aditya-Jambhale](https://github.com/Aditya-jambhale)
 EventKonnect is an **open-source Event Management Platform** built with [Next.js](https://nextjs.org/).  
 It helps organizers create, manage, and promote events while providing attendees with seamless booking and notifications.  
 
